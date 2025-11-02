@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1024">
+  <title>Museum of Care — Visual Assemblies</title>
+  <style>
+    body{font-family: Arial; margin:0;padding:0;}
+    .container{max-width:1200px;margin:0 auto}
+    .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+    #title{font-size:42px;margin:32px 0}
+    .card{border:1px solid #ddd;padding:12px}
+    .card img{max-width:100%}
+    .btn{display:inline-block;padding:8px 12px;border:1px solid #000;text-decoration:none}
+  </style>
+  <style>
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .card{border: 3px dotted red}
+  </style>
+</head>
+
+<body style="background:#fff;">
+  <div class="container">
+    <header id="top">
+      <h1 id="title" style="font-size: 48px; margin: 18px 0 10px 0;">
+  Visual Assemblies <span style="color: grey;">— Museum of Care</span></h1>
+      <nav>
+        <ul style="display:flex; list-style:none; gap:16px; padding-left:0;">
+          <li><a href="/rooms" style="color:#222">Rooms</a>
+          <li><a href="/visual-assemblies" style="color:#222">Visual Assemblies</a>
+          <li><a href="/events" style="color:#222">Events</a>
+          <li><a href="/about" style="color:#222">About</a>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" style="padding:16px; border: 1px solid #eee">
+      <div class="hero-inner">
+        <h2 id="intro">Collective mapping and discussion format</h2>
+        <p style="max-width:760px">Visual Assemblies are open public events where participants draw, annotate, and debate a topic on large sheets of paper. Below is a selection of past assemblies.</p>
+      </div>
+    </section>
+
+    <section class="assemblies">
+      <div class="grid" id="list">
+        <div class="card" style="padding:8px;display:block">
+          <img alt src="https://via.placeholder.com/600x360?text=Assembly+1">
+          <h3>Climate & Care — Bern 2023</h3>
+          <p>Exploring climate justice through mutual aid practices and local infrastructures.
+        </div>
+
+        <div class="card">
+          <img alt src="https://via.placeholder.com/600x360?text=Assembly+2">
+          <h3>Housing & Commons — London 2022</h3>
+          <p>Neighborhood visions for shared spaces and public resources.</p>
+        </div>
+
+        <div class="card">
+          <img alt src="https://via.placeholder.com/600x360?text=Assembly+3">
+          <h3>Debt, Power, Solidarity — NYC 2021</h3>
+          <p>Public discussion on debt abolition, labor, and care networks.</p>
+        </div>
+
+        <div class="card">
+          <img alt src="https://via.placeholder.com/600x360?text=Assembly+4">
+          <h3>Education as Commons — Nairobi 2024</h3>
+          <p>Designing community-run study rooms and free curricula.</p>
+        </div>
+
+      </div>
+
+      <div class="cta" style="margin:24px 0">
+        <a class="btn" id="more" href="#"
+           style="padding:14px 24px; border:2px solid black; background:white; font-weight:bold">
+           Load more
+      </a>
+    </div>
+    </section>
+
+    <footer style="margin-top:48px; border-top:1px solid #eee; padding:16px 0">
+      <small> Museum of Care — Visual Assemblies</small>
+    </footer>
+  </div>
+
+  <script>
+    window.addEventListener('resize', function(){
+      var g = document.querySelector('.grid');
+      if (window.innerWidth < 768) {
+        g.style.gridTemplateColumns = '1fr 1fr 1fr';
+      }
+    })
+  </script>
+
+</body>
+</html>
